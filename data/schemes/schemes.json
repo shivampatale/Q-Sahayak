@@ -1,0 +1,1080 @@
+[
+  {
+    "scheme_id": "MH-EDU-001",
+    "version_no": 1,
+    "name": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavritti Yojna (EBC)",
+    "government_level": "state",
+    "state": "Maharashtra",
+    "category": "education",
+    "status": "active",
+    "benefits": "50% tuition fee and 50% exam fee reimbursement for professional and non-professional courses.",
+    "keywords": [
+      "fees",
+      "tuition",
+      "college",
+      "student",
+      "engineering",
+      "ebc",
+      "scholarship",
+      "education"
+    ],
+    "restricted_with": [
+      "CEN-EDU-001",
+      "MH-EDU-003"
+    ],
+    "required_documents": [
+      "income_certificate",
+      "domicile_certificate",
+      "admission_proof",
+      "marksheet"
+    ],
+    "official_source_url": "https://mahadbt.maharashtra.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "mh_domicile",
+          "field": "background.domicile_state",
+          "operator": "equals",
+          "value": "Maharashtra"
+        },
+        {
+          "rule_id": "income_cap",
+          "field": "family.annual_income",
+          "operator": "lte",
+          "value": 800000
+        },
+        {
+          "rule_id": "enrolled",
+          "field": "education.is_enrolled",
+          "operator": "equals",
+          "value": true
+        },
+        {
+          "rule_id": "caste_general",
+          "field": "background.caste_category",
+          "operator": "in",
+          "value": [
+            "General",
+            "EWS",
+            "SEBC"
+          ]
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Provides 50% tuition and exam fee reimbursement to Economically Backward Class (EBC) students pursuing approved courses in Maharashtra.",
+      "eligibility": "Must be a Maharashtra domicile student enrolled via CAP/approved admission with annual family income up to Rs. 8,00,000.",
+      "documents": "Maharashtra Domicile Certificate, Tehsildar Income Certificate, CAP Allotment Letter, previous year marksheet, and Aadhaar-linked bank account.",
+      "application": "Apply online through the MahaDBT portal (mahadbt.maharashtra.gov.in) under Directorate of Higher/Technical Education."
+    }
+  },
+  {
+    "scheme_id": "MH-EDU-002",
+    "version_no": 1,
+    "name": "Dr. Panjabrao Deshmukh Vasatigruh Nirvah Bhatta Yojna",
+    "government_level": "state",
+    "state": "Maharashtra",
+    "category": "education",
+    "status": "active",
+    "benefits": "Hostel maintenance allowance up to Rs. 30,000 per year for metro cities and Rs. 20,000 for other cities.",
+    "keywords": [
+      "hostel",
+      "accommodation",
+      "allowance",
+      "rent",
+      "student",
+      "living",
+      "education"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "income_certificate",
+      "domicile_certificate",
+      "hostel_proof",
+      "admission_proof"
+    ],
+    "official_source_url": "https://mahadbt.maharashtra.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "mh_domicile",
+          "field": "background.domicile_state",
+          "operator": "equals",
+          "value": "Maharashtra"
+        },
+        {
+          "rule_id": "income_cap",
+          "field": "family.annual_income",
+          "operator": "lte",
+          "value": 800000
+        },
+        {
+          "rule_id": "enrolled",
+          "field": "education.is_enrolled",
+          "operator": "equals",
+          "value": true
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Financial assistance for hostel and living expenses for students studying away from their hometown in Maharashtra.",
+      "eligibility": "Maharashtra domicile students enrolled in professional courses with family income up to Rs. 8,00,000 (higher slab for registered labour/marginal farmer wards).",
+      "documents": "Domicile Certificate, Income Certificate, Registered Hostel/Rent Agreement, and College Admission Proof.",
+      "application": "Apply online on the MahaDBT portal under Hostel Maintenance Allowance."
+    }
+  },
+  {
+    "scheme_id": "MH-EDU-003",
+    "version_no": 1,
+    "name": "Post Matric Scholarship to OBC Students (Maharashtra)",
+    "government_level": "state",
+    "state": "Maharashtra",
+    "category": "education",
+    "status": "active",
+    "benefits": "Tuition fee, exam fee, and maintenance allowance for OBC students.",
+    "keywords": [
+      "obc",
+      "scholarship",
+      "fees",
+      "tuition",
+      "college",
+      "student",
+      "education"
+    ],
+    "restricted_with": [
+      "MH-EDU-001",
+      "CEN-EDU-001"
+    ],
+    "required_documents": [
+      "income_certificate",
+      "caste_certificate",
+      "caste_validity",
+      "domicile_certificate",
+      "admission_proof"
+    ],
+    "official_source_url": "https://mahadbt.maharashtra.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "mh_domicile",
+          "field": "background.domicile_state",
+          "operator": "equals",
+          "value": "Maharashtra"
+        },
+        {
+          "rule_id": "caste_obc",
+          "field": "background.caste_category",
+          "operator": "equals",
+          "value": "OBC"
+        },
+        {
+          "rule_id": "income_cap",
+          "field": "family.annual_income",
+          "operator": "lte",
+          "value": 150000
+        },
+        {
+          "rule_id": "enrolled",
+          "field": "education.is_enrolled",
+          "operator": "equals",
+          "value": true
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Covers tuition fees, exam fees, and maintenance allowance for OBC category students in post-matric courses.",
+      "eligibility": "Maharashtra domicile OBC students with annual family income up to Rs. 1,50,000 (freeship up to Rs. 8,00,000).",
+      "documents": "Caste Certificate, Caste Validity (for professional courses), Non-Creamy Layer / Income Certificate, Domicile Certificate.",
+      "application": "Apply through MahaDBT portal under OBC, SEBC, VJNT & SBC Welfare Department."
+    }
+  },
+  {
+    "scheme_id": "MH-EDU-004",
+    "version_no": 1,
+    "name": "Government of India Post-Matric Scholarship for SC Students (Maharashtra)",
+    "government_level": "state",
+    "state": "Maharashtra",
+    "category": "education",
+    "status": "active",
+    "benefits": "100% tuition fee, exam fee reimbursement, and monthly maintenance allowance.",
+    "keywords": [
+      "sc",
+      "scholarship",
+      "fees",
+      "tuition",
+      "college",
+      "student",
+      "education"
+    ],
+    "restricted_with": [
+      "MH-EDU-001",
+      "CEN-EDU-001"
+    ],
+    "required_documents": [
+      "income_certificate",
+      "caste_certificate",
+      "domicile_certificate",
+      "marksheet"
+    ],
+    "official_source_url": "https://mahadbt.maharashtra.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "mh_domicile",
+          "field": "background.domicile_state",
+          "operator": "equals",
+          "value": "Maharashtra"
+        },
+        {
+          "rule_id": "caste_sc",
+          "field": "background.caste_category",
+          "operator": "equals",
+          "value": "SC"
+        },
+        {
+          "rule_id": "income_cap",
+          "field": "family.annual_income",
+          "operator": "lte",
+          "value": 250000
+        },
+        {
+          "rule_id": "enrolled",
+          "field": "education.is_enrolled",
+          "operator": "equals",
+          "value": true
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Full tuition and exam fee coverage with maintenance allowance for Scheduled Caste students pursuing post-matric education.",
+      "eligibility": "SC category students domiciled in Maharashtra with annual family income up to Rs. 2,50,000.",
+      "documents": "SC Caste Certificate, Income Certificate, Domicile Certificate, Marksheet, and Admission Proof.",
+      "application": "Apply via MahaDBT under Social Justice and Special Assistance Department."
+    }
+  },
+  {
+    "scheme_id": "CEN-EDU-001",
+    "version_no": 1,
+    "name": "Central Sector Scheme of Scholarship for College and University Students",
+    "government_level": "central",
+    "state": "ALL",
+    "category": "education",
+    "status": "active",
+    "benefits": "Rs. 12,000/year for UG (first 3 years) and Rs. 20,000/year for PG / 4th-5th year professional courses.",
+    "keywords": [
+      "scholarship",
+      "merit",
+      "college",
+      "university",
+      "fees",
+      "student",
+      "central",
+      "education"
+    ],
+    "restricted_with": [
+      "MH-EDU-001",
+      "MH-EDU-003",
+      "MH-EDU-004"
+    ],
+    "required_documents": [
+      "income_certificate",
+      "marksheet",
+      "admission_proof",
+      "aadhaar"
+    ],
+    "official_source_url": "https://scholarships.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "income_cap",
+          "field": "family.annual_income",
+          "operator": "lte",
+          "value": 450000
+        },
+        {
+          "rule_id": "enrolled",
+          "field": "education.is_enrolled",
+          "operator": "equals",
+          "value": true
+        },
+        {
+          "rule_id": "age_range",
+          "field": "profile.age",
+          "operator": "between",
+          "value": [
+            17,
+            25
+          ]
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Merit-cum-means national scholarship by the Ministry of Education for top Class 12 board performers.",
+      "eligibility": "Above 80th percentile in Class 12, enrolled in regular degree course, aged 17-25, annual family income <= Rs. 4,50,000.",
+      "documents": "Class 12 Marksheet, Family Income Certificate, Bonafide/Admission Proof, Aadhaar-seeded Bank Account.",
+      "application": "Apply online through the National Scholarship Portal (scholarships.gov.in)."
+    }
+  },
+  {
+    "scheme_id": "CEN-EDU-002",
+    "version_no": 1,
+    "name": "AICTE Pragati Scholarship Scheme for Girl Students",
+    "government_level": "central",
+    "state": "ALL",
+    "category": "education",
+    "status": "active",
+    "benefits": "Rs. 50,000 per annum for every year of study (tuition, laptop, books, fees).",
+    "keywords": [
+      "girl",
+      "women",
+      "engineering",
+      "technical",
+      "aicte",
+      "scholarship",
+      "fees",
+      "education"
+    ],
+    "restricted_with": [
+      "CEN-EDU-001"
+    ],
+    "required_documents": [
+      "income_certificate",
+      "marksheet",
+      "admission_proof",
+      "aadhaar"
+    ],
+    "official_source_url": "https://scholarships.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "female_only",
+          "field": "profile.gender",
+          "operator": "equals",
+          "value": "female"
+        },
+        {
+          "rule_id": "income_cap",
+          "field": "family.annual_income",
+          "operator": "lte",
+          "value": 800000
+        },
+        {
+          "rule_id": "enrolled",
+          "field": "education.is_enrolled",
+          "operator": "equals",
+          "value": true
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Supports female students admitted to AICTE-approved technical diploma or degree programmes.",
+      "eligibility": "Female student enrolled in 1st year (or lateral entry 2nd year) of AICTE-approved technical course; family income <= Rs. 8,00,000.",
+      "documents": "Income Certificate, Admission Letter, 10th/12th Marksheet, Aadhaar Card.",
+      "application": "Apply online via the National Scholarship Portal (scholarships.gov.in)."
+    }
+  },
+  {
+    "scheme_id": "CEN-AGR-001",
+    "version_no": 1,
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "government_level": "central",
+    "state": "ALL",
+    "category": "agriculture",
+    "status": "active",
+    "benefits": "Rs. 6,000 per year direct benefit transfer in three equal instalments of Rs. 2,000.",
+    "keywords": [
+      "farmer",
+      "agriculture",
+      "kisan",
+      "land",
+      "crop",
+      "income support"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "land_record",
+      "aadhaar"
+    ],
+    "official_source_url": "https://pmkisan.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "is_farmer",
+          "field": "profile.occupation",
+          "operator": "equals",
+          "value": "farmer"
+        },
+        {
+          "rule_id": "adult",
+          "field": "profile.age",
+          "operator": "gte",
+          "value": 18
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Central income support scheme for all landholding farmer families across India.",
+      "eligibility": "Landholding farmer families with cultivable land in their name; institutional landholders and income-tax payers are excluded.",
+      "documents": "7/12 Land Record Extract (Satbara), Aadhaar Card, Aadhaar-seeded Bank Account.",
+      "application": "Register via pmkisan.gov.in or nearest CSC / Patwari office."
+    }
+  },
+  {
+    "scheme_id": "MH-AGR-001",
+    "version_no": 1,
+    "name": "Namo Shetkari Mahasanman Nidhi Yojna (Maharashtra)",
+    "government_level": "state",
+    "state": "Maharashtra",
+    "category": "agriculture",
+    "status": "active",
+    "benefits": "Additional Rs. 6,000 per year to Maharashtra farmers over and above PM-KISAN.",
+    "keywords": [
+      "farmer",
+      "shetkari",
+      "maharashtra",
+      "agriculture",
+      "land",
+      "kisan"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "land_record",
+      "domicile_certificate",
+      "aadhaar"
+    ],
+    "official_source_url": "https://nsmny.mahait.org/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "mh_domicile",
+          "field": "background.domicile_state",
+          "operator": "equals",
+          "value": "Maharashtra"
+        },
+        {
+          "rule_id": "is_farmer",
+          "field": "profile.occupation",
+          "operator": "equals",
+          "value": "farmer"
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Maharashtra state top-up providing Rs. 6,000/year in three instalments to PM-KISAN beneficiaries.",
+      "eligibility": "Landholding farmers domiciled in Maharashtra who are registered under PM-KISAN.",
+      "documents": "7/12 Land Record, Maharashtra Domicile, Aadhaar-linked Bank Account.",
+      "application": "Beneficiaries registered under PM-KISAN in Maharashtra are enrolled via state agriculture portal (nsmny.mahait.org)."
+    }
+  },
+  {
+    "scheme_id": "CEN-AGR-002",
+    "version_no": 1,
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "government_level": "central",
+    "state": "ALL",
+    "category": "agriculture",
+    "status": "active",
+    "benefits": "Subsidized crop insurance against natural calamities, pests, and diseases.",
+    "keywords": [
+      "crop",
+      "insurance",
+      "farmer",
+      "agriculture",
+      "fasal",
+      "drought",
+      "flood"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "land_record",
+      "aadhaar"
+    ],
+    "official_source_url": "https://pmfby.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "is_farmer",
+          "field": "profile.occupation",
+          "operator": "equals",
+          "value": "farmer"
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Provides comprehensive crop insurance cover at low farmer premium (2% Kharif, 1.5% Rabi, 5% commercial/horticulture).",
+      "eligibility": "All farmers including sharecroppers and tenant farmers growing notified crops in notified areas.",
+      "documents": "Land Record / Tenancy Agreement, Sowing Certificate, Aadhaar Card, Bank Passbook.",
+      "application": "Apply via pmfby.gov.in, bank branch, or CSC before seasonal cut-off date."
+    }
+  },
+  {
+    "scheme_id": "MH-WOM-001",
+    "version_no": 1,
+    "name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+    "government_level": "state",
+    "state": "Maharashtra",
+    "category": "social_welfare",
+    "status": "active",
+    "benefits": "Monthly financial assistance of Rs. 1,500 transferred directly to the woman's bank account.",
+    "keywords": [
+      "women",
+      "ladki bahin",
+      "monthly",
+      "financial assistance",
+      "maharashtra",
+      "social welfare"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "income_certificate",
+      "domicile_certificate",
+      "aadhaar"
+    ],
+    "official_source_url": "https://ladakibahin.maharashtra.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "mh_domicile",
+          "field": "background.domicile_state",
+          "operator": "equals",
+          "value": "Maharashtra"
+        },
+        {
+          "rule_id": "female_only",
+          "field": "profile.gender",
+          "operator": "equals",
+          "value": "female"
+        },
+        {
+          "rule_id": "age_21_65",
+          "field": "profile.age",
+          "operator": "between",
+          "value": [
+            21,
+            65
+          ]
+        },
+        {
+          "rule_id": "income_cap",
+          "field": "family.annual_income",
+          "operator": "lte",
+          "value": 250000
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Provides Rs. 1,500/month direct financial support for economic independence and nutrition of women in Maharashtra.",
+      "eligibility": "Women domiciled in Maharashtra aged 21 to 65 with annual family income up to Rs. 2,50,000.",
+      "documents": "Aadhaar Card, Maharashtra Domicile (or 15-year proof), Income Certificate / Orange or Yellow Ration Card, Bank Account.",
+      "application": "Apply online via ladakibahin.maharashtra.gov.in or Nari Shakti Doot app."
+    }
+  },
+  {
+    "scheme_id": "MH-EMP-001",
+    "version_no": 1,
+    "name": "Mukhyamantri Yuva Karya Prashikshan Yojana (Maharashtra)",
+    "government_level": "state",
+    "state": "Maharashtra",
+    "category": "employment",
+    "status": "active",
+    "benefits": "Paid 6-month internship stipend: Rs. 6,000 (12th), Rs. 8,000 (ITI/Diploma), Rs. 10,000 (Graduate/PG).",
+    "keywords": [
+      "internship",
+      "stipend",
+      "youth",
+      "unemployed",
+      "graduate",
+      "job",
+      "training",
+      "employment"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "domicile_certificate",
+      "marksheet",
+      "aadhaar"
+    ],
+    "official_source_url": "https://rojgar.mahaswayam.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "mh_domicile",
+          "field": "background.domicile_state",
+          "operator": "equals",
+          "value": "Maharashtra"
+        },
+        {
+          "rule_id": "age_18_35",
+          "field": "profile.age",
+          "operator": "between",
+          "value": [
+            18,
+            35
+          ]
+        },
+        {
+          "rule_id": "job_seeker",
+          "field": "profile.occupation",
+          "operator": "in",
+          "value": [
+            "unemployed",
+            "student",
+            "job_seeker"
+          ]
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Provides paid on-the-job work training and monthly stipend to Maharashtra youth in private and government establishments.",
+      "eligibility": "Maharashtra domicile candidates aged 18 to 35 with minimum 12th pass, ITI, Diploma, Graduate, or PG qualification.",
+      "documents": "Domicile Certificate, Educational Qualification Certificate, Aadhaar Card, Bank Account.",
+      "application": "Register on Mahaswayam portal (rojgar.mahaswayam.gov.in)."
+    }
+  },
+  {
+    "scheme_id": "CEN-EMP-001",
+    "version_no": 1,
+    "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY 4.0)",
+    "government_level": "central",
+    "state": "ALL",
+    "category": "employment",
+    "status": "active",
+    "benefits": "Free industry-relevant short-term skill training, certification, and placement assistance.",
+    "keywords": [
+      "skill",
+      "training",
+      "kaushal",
+      "job",
+      "employment",
+      "certificate",
+      "youth"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "aadhaar"
+    ],
+    "official_source_url": "https://www.skillindiadigital.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "age_15_45",
+          "field": "profile.age",
+          "operator": "between",
+          "value": [
+            15,
+            45
+          ]
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Flagship skill development scheme offering free short-term training and Recognition of Prior Learning (RPL).",
+      "eligibility": "Indian citizens aged 15 to 45 seeking industry-recognized skill certification.",
+      "documents": "Aadhaar Card and Bank Account details.",
+      "application": "Enroll through Skill India Digital Hub (skillindiadigital.gov.in)."
+    }
+  },
+  {
+    "scheme_id": "CEN-ENT-001",
+    "version_no": 1,
+    "name": "Pradhan Mantri Mudra Yojana (PMMY)",
+    "government_level": "central",
+    "state": "ALL",
+    "category": "entrepreneurship",
+    "status": "active",
+    "benefits": "Collateral-free business loans up to Rs. 10 lakh (Shishu, Kishore, Tarun categories).",
+    "keywords": [
+      "business",
+      "loan",
+      "mudra",
+      "entrepreneur",
+      "startup",
+      "shop",
+      "msme"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "aadhaar",
+      "pan_card"
+    ],
+    "official_source_url": "https://www.udyamimitra.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "adult",
+          "field": "profile.age",
+          "operator": "gte",
+          "value": 18
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Provides collateral-free institutional credit for non-corporate, non-farm small and micro enterprises.",
+      "eligibility": "Any Indian citizen aged 18+ with a viable business plan for manufacturing, trading, or services.",
+      "documents": "Identity Proof (Aadhaar/PAN), Address Proof, Business Plan/Quotation.",
+      "application": "Apply via JanSamarth / UdyamiMitra portal (udyamimitra.in) or any public/private bank."
+    }
+  },
+  {
+    "scheme_id": "CEN-ENT-002",
+    "version_no": 1,
+    "name": "PM Vishwakarma Yojana",
+    "government_level": "central",
+    "state": "ALL",
+    "category": "entrepreneurship",
+    "status": "active",
+    "benefits": "Toolkit incentive of Rs. 15,000, skill training stipend Rs. 500/day, and collateral-free loan up to Rs. 3 lakh at 5% interest.",
+    "keywords": [
+      "artisan",
+      "craftsman",
+      "vishwakarma",
+      "toolkit",
+      "loan",
+      "business",
+      "entrepreneurship"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "aadhaar"
+    ],
+    "official_source_url": "https://pmvishwakarma.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "adult",
+          "field": "profile.age",
+          "operator": "gte",
+          "value": 18
+        },
+        {
+          "rule_id": "artisan_occ",
+          "field": "profile.occupation",
+          "operator": "in",
+          "value": [
+            "artisan",
+            "self_employed",
+            "craftsman"
+          ]
+        }
+      ]
+    },
+    "sections": {
+      "overview": "End-to-end support for traditional artisans and craftspeople across 18 recognized trades.",
+      "eligibility": "Artisans aged 18+ working with hands and tools in one of 18 traditional trades on a self-employment basis.",
+      "documents": "Aadhaar Card, Ration Card, Bank Account details.",
+      "application": "Register via CSC at pmvishwakarma.gov.in."
+    }
+  },
+  {
+    "scheme_id": "CEN-HLT-001",
+    "version_no": 1,
+    "name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)",
+    "government_level": "central",
+    "state": "ALL",
+    "category": "healthcare",
+    "status": "active",
+    "benefits": "Cashless health insurance cover of Rs. 5 lakh per family per year for secondary and tertiary hospitalization.",
+    "keywords": [
+      "health",
+      "hospital",
+      "medical",
+      "insurance",
+      "ayushman",
+      "treatment"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "aadhaar",
+      "ration_card"
+    ],
+    "official_source_url": "https://beneficiary.nha.gov.in/",
+    "eligibility_rule": {
+      "mode": "any",
+      "rules": [
+        {
+          "rule_id": "low_income",
+          "field": "family.annual_income",
+          "operator": "lte",
+          "value": 250000
+        },
+        {
+          "rule_id": "senior_70",
+          "field": "profile.age",
+          "operator": "gte",
+          "value": 70
+        }
+      ]
+    },
+    "sections": {
+      "overview": "World's largest publicly funded health assurance scheme providing Rs. 5 lakh annual cashless hospitalization cover.",
+      "eligibility": "Eligible low-income / SECC families and all senior citizens aged 70 years and above regardless of income.",
+      "documents": "Aadhaar Card, Ration Card / Family ID.",
+      "application": "Check eligibility and generate Ayushman Card at beneficiary.nha.gov.in."
+    }
+  },
+  {
+    "scheme_id": "MH-HLT-001",
+    "version_no": 1,
+    "name": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)",
+    "government_level": "state",
+    "state": "Maharashtra",
+    "category": "healthcare",
+    "status": "active",
+    "benefits": "Cashless medical treatment up to Rs. 5 lakh per family per year across empanelled hospitals in Maharashtra.",
+    "keywords": [
+      "health",
+      "hospital",
+      "medical",
+      "maharashtra",
+      "mjpjay",
+      "treatment"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "domicile_certificate",
+      "ration_card",
+      "aadhaar"
+    ],
+    "official_source_url": "https://www.jeevandayee.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "mh_domicile",
+          "field": "background.domicile_state",
+          "operator": "equals",
+          "value": "Maharashtra"
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Integrated with AB-PMJAY to provide Rs. 5 lakh cashless hospitalization cover for Maharashtra families.",
+      "eligibility": "All families domiciled in Maharashtra with valid ration card / domicile proof.",
+      "documents": "Maharashtra Domicile / Ration Card and Aadhaar Card.",
+      "application": "Visit any empanelled hospital Aarogyamitra desk or jeevandayee.gov.in."
+    }
+  },
+  {
+    "scheme_id": "CEN-HSG-001",
+    "version_no": 1,
+    "name": "Pradhan Mantri Awas Yojana - Gramin (PMAY-G)",
+    "government_level": "central",
+    "state": "ALL",
+    "category": "housing",
+    "status": "active",
+    "benefits": "Financial assistance of Rs. 1.20 lakh (plains) / Rs. 1.30 lakh (hilly areas) for pucca house construction.",
+    "keywords": [
+      "house",
+      "housing",
+      "awas",
+      "rural",
+      "home",
+      "construction"
+    ],
+    "restricted_with": [
+      "CEN-HSG-002"
+    ],
+    "required_documents": [
+      "income_certificate",
+      "aadhaar"
+    ],
+    "official_source_url": "https://pmayg.nic.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "rural_only",
+          "field": "background.area_type",
+          "operator": "equals",
+          "value": "rural"
+        },
+        {
+          "rule_id": "income_cap",
+          "field": "family.annual_income",
+          "operator": "lte",
+          "value": 300000
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Assists houseless rural families and those living in kutcha/dilapidated houses to build a pucca house.",
+      "eligibility": "Rural households without a pucca house and meeting SECC/Awaas+ deprivation criteria.",
+      "documents": "Aadhaar Card, Job Card (MGNREGA), Bank Account, Income/Category Proof.",
+      "application": "Identified via Gram Sabha and Awaas+ survey at pmayg.nic.in."
+    }
+  },
+  {
+    "scheme_id": "CEN-HSG-002",
+    "version_no": 1,
+    "name": "Pradhan Mantri Awas Yojana - Urban 2.0 (PMAY-U)",
+    "government_level": "central",
+    "state": "ALL",
+    "category": "housing",
+    "status": "active",
+    "benefits": "Interest subsidy and financial assistance for EWS/LIG/MIG urban families to buy or build a house.",
+    "keywords": [
+      "house",
+      "housing",
+      "awas",
+      "urban",
+      "home",
+      "subsidy",
+      "flat"
+    ],
+    "restricted_with": [
+      "CEN-HSG-001"
+    ],
+    "required_documents": [
+      "income_certificate",
+      "aadhaar"
+    ],
+    "official_source_url": "https://pmaymis.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "urban_only",
+          "field": "background.area_type",
+          "operator": "equals",
+          "value": "urban"
+        },
+        {
+          "rule_id": "income_cap",
+          "field": "family.annual_income",
+          "operator": "lte",
+          "value": 900000
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Supports urban EWS (<= Rs. 3L), LIG (<= Rs. 6L), and MIG (<= Rs. 9L) families in acquiring an affordable pucca house.",
+      "eligibility": "Urban resident family not owning a pucca house anywhere in India, with annual income up to Rs. 9,00,000.",
+      "documents": "Aadhaar Card, Income Certificate, Bank Account, Address Proof.",
+      "application": "Apply online via pmaymis.gov.in."
+    }
+  },
+  {
+    "scheme_id": "MH-SOC-001",
+    "version_no": 1,
+    "name": "Shravanbal Seva Rajya Nivruttivetan Yojana (Maharashtra Senior Pension)",
+    "government_level": "state",
+    "state": "Maharashtra",
+    "category": "social_welfare",
+    "status": "active",
+    "benefits": "Monthly pension of Rs. 1,500 for destitute senior citizens in Maharashtra.",
+    "keywords": [
+      "senior",
+      "pension",
+      "old age",
+      "elderly",
+      "maharashtra",
+      "social welfare"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "income_certificate",
+      "domicile_certificate",
+      "aadhaar"
+    ],
+    "official_source_url": "https://aaplesarkar.mahaonline.gov.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "mh_domicile",
+          "field": "background.domicile_state",
+          "operator": "equals",
+          "value": "Maharashtra"
+        },
+        {
+          "rule_id": "senior_65",
+          "field": "profile.age",
+          "operator": "gte",
+          "value": 65
+        },
+        {
+          "rule_id": "income_cap",
+          "field": "family.annual_income",
+          "operator": "lte",
+          "value": 50000
+        }
+      ]
+    },
+    "sections": {
+      "overview": "State monthly pension scheme for destitute senior citizens in Maharashtra.",
+      "eligibility": "Maharashtra resident aged 65 years or above with annual family income up to Rs. 50,000.",
+      "documents": "Age Proof, 15-Year Domicile Proof, Income Certificate, Aadhaar, Bank Passbook.",
+      "application": "Apply via Aaple Sarkar portal (aaplesarkar.mahaonline.gov.in) or Tehsil office."
+    }
+  },
+  {
+    "scheme_id": "CEN-SOC-001",
+    "version_no": 1,
+    "name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+    "government_level": "central",
+    "state": "ALL",
+    "category": "social_welfare",
+    "status": "active",
+    "benefits": "Monthly pension for BPL persons with severe or multiple disabilities (central + state top-up).",
+    "keywords": [
+      "disability",
+      "divyang",
+      "pension",
+      "handicapped",
+      "social welfare"
+    ],
+    "restricted_with": [],
+    "required_documents": [
+      "disability_certificate",
+      "income_certificate",
+      "aadhaar"
+    ],
+    "official_source_url": "https://nsap.nic.in/",
+    "eligibility_rule": {
+      "mode": "all",
+      "rules": [
+        {
+          "rule_id": "age_18_79",
+          "field": "profile.age",
+          "operator": "between",
+          "value": [
+            18,
+            79
+          ]
+        },
+        {
+          "rule_id": "has_disability",
+          "field": "final_checks.has_severe_disability",
+          "operator": "equals",
+          "value": true
+        },
+        {
+          "rule_id": "income_cap",
+          "field": "family.annual_income",
+          "operator": "lte",
+          "value": 100000
+        }
+      ]
+    },
+    "sections": {
+      "overview": "Provides monthly social assistance pension to BPL individuals with 80% or more disability.",
+      "eligibility": "Citizens aged 18-79 belonging to BPL households with severe/multiple disability (>=80%).",
+      "documents": "UDID / Disability Certificate, BPL/Income Proof, Age Proof, Aadhaar Card.",
+      "application": "Apply via UMANG / NSAP portal (nsap.nic.in) or District Social Welfare Office."
+    }
+  }
+]
