@@ -17,7 +17,7 @@ cd services/api
 pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8000
 ```
-Open Swagger API docs at **http://localhost:8000/docs** (share this with the frontend developer).
+Open Swagger API docs at **http://localhost:8000/docs** 
 
 ## Quick Start (Docker Compose with PostgreSQL + Redis + Qdrant)
 ```bash
